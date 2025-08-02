@@ -1,0 +1,34 @@
+// Color variables
+$primary-color: #646cff;
+$primary-color-hover: #535bf2;
+$secondary-color: #61dafb;
+$background-color: #242424;
+$text-color: rgba(255, 255, 255, 0.87);
+$text-color-muted: #888;
+$button-bg: #1a1a1a;
+
+// Font variables
+$font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+$font-size-base: 1em;
+$font-size-large: 3.2em;
+$line-height-base: 1.5;
+$line-height-heading: 1.1;
+
+// Spacing variables
+$padding-small: 0.6em 1.2em;
+$padding-medium: 1.5em;
+$padding-large: 2em;
+$margin-auto: 0 auto;
+
+// Border radius
+$border-radius: 8px;
+
+// Transition
+$transition-duration: 0.25s;
+$transition-filter: 300ms;
+
+// Layout
+$max-width: 1280px;
+$min-width: 320px;
+$min-height: 100vh;
+$logo-height: 6em;

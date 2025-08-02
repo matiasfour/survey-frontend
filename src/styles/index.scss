@@ -1,0 +1,8 @@
+// Main Sass entry point
+// Import order matters: variables and mixins first, then components
+
+@import './variables.scss';
+@import './globals.scss';
+
+// You can import this file in any component that needs access to all styles
+// Example: @import '../styles/index';

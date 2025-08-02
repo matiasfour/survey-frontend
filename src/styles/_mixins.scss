@@ -1,0 +1,43 @@
+// Mixins for common patterns
+
+// Flexbox center mixin
+@mixin flex-center {
+  display: flex;
+  place-items: center;
+}
+
+// Button mixin
+@mixin button-base {
+  border-radius: $border-radius;
+  border: 1px solid transparent;
+  padding: $padding-small;
+  font-size: $font-size-base;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: $button-bg;
+  cursor: pointer;
+  transition: border-color $transition-duration;
+  
+  &:hover {
+    border-color: $primary-color;
+  }
+}
+
+// Logo hover effect mixin
+@mixin logo-hover-effect($color) {
+  &:hover {
+    filter: drop-shadow(0 0 2em #{$color}aa);
+  }
+}
+
+// Media query mixin for reduced motion
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: no-preference) {
+    @content;
+  }
+}
+
+// Card styling mixin
+@mixin card {
+  padding: $padding-large;
+}
